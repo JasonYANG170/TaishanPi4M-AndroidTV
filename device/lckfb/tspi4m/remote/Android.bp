@@ -1,0 +1,9 @@
+android_app {
+    name: "TaishanPiRemote",
+    manifest: "AndroidManifest.xml",
+    srcs: ["*.java"],
+    resource_dirs: ["res"],
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+}
